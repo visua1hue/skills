@@ -1,7 +1,6 @@
 # Credits
 
 - Lauren Tan, [pstack poteto-mode](https://github.com/cursor/plugins/tree/main/pstack/skills/poteto-mode), MIT.
-  - Merge-frontier unblocking rules
   - Worktree cleanup steps
   - Copyright (c) 2026 Lauren Tan.
 
