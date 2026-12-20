@@ -1,10 +1,10 @@
 # Credits
 
-- Lauren Tan, [pstack poteto-mode](https://github.com/cursor/plugins/tree/main/pstack/skills/poteto-mode), MIT.
+- Lauren Tan, [pstack poteto-mode](https://github.com/cursor/plugins/tree/main/pstack/skills/poteto-mode) (MIT)
   - Worktree cleanup steps
   - Copyright (c) 2026 Lauren Tan.
 
-- Theo Browne, [tstack](https://github.com/t3dotgg/tstack), MIT.
+- Theo Browne, [tstack](https://github.com/t3dotgg/tstack) (MIT)
   - Review-fix scope rule
   - Bot findings checked against source
   - PRs opened ready for review bots
