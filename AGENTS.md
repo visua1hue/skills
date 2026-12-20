@@ -1,2 +1,2 @@
-- Load `neural-contract` before you change files, run commands that change state, decide something the user has not specified, or say work is done. It covers code, tests, git, and data, and says when to ask, when to push back, and what needs confirming first.
+- Load `neural-contract` before you produce a change artifact: a diff, a file, a config, data, a branch. Applies to every change, and to saying it is done.
 - Load `neural-antipattern` at the start of every session and again after context compaction. Applies to all output artifacts, except code.

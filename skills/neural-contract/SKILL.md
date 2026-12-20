@@ -1,13 +1,13 @@
 ---
 name: neural-contract
-description: "Rules for changing code, files, and state, and for when work counts as done: check facts and ask about intent, smallest diff, visible failures, root-cause fixes, tests that protect a contract, and proof where the change shows up. Use before changing files, running commands that change state, deciding something the user has not specified, or saying work is done."
+description: "Binding rules for every change artifact: a diff, a file, a config, data, a branch. What to check before, what to ship, what counts as proof. Load before any change and before saying it is done."
 ---
 
 # Neural Contract
 
-Rules for changing code and state, and for when work counts as done. A project's own rules (`AGENTS.md`, lint config) win where they conflict.
+The contract every change artifact must meet, whatever its form: a diff, a line, a file, a config, a row of data, a branch. It binds before the change, while making it, and when the work is called done. A project's own rules (`AGENTS.md`, lint config) win where they conflict.
 
-Domain detail lives in sibling skills: UI in `ui-baseline`, animation in `motion-sense` and `motion-engine`, commits and PRs in `git-stack-flow`.
+Domain detail lives in sibling skills: UI and animation in `motion-engine`, commits and PRs in `git-stack-flow`.
 
 ## Before changing
 
@@ -74,5 +74,6 @@ Domain detail lives in sibling skills: UI in `ui-baseline`, animation in `motion
   - Data or migration: run it on realistic data, compare counts or samples before and after.
   - Performance: the same measurement before and after, both numbers.
   - Refactor: the same checks pass before and after.
+  - Config, infrastructure, or data: show the resulting state and the thing that reads it working.
 - A check you could not run is "unverified", not "passed". "Inconclusive" is not a pass.
 - The reply states what was checked, where, and the evidence. Claims cite `file:line`, a commit, or command output. Mark anything inferred as inferred.
