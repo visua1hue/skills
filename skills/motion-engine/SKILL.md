@@ -149,8 +149,8 @@ Rules for deciding whether and how UI animates, and for shipping it without drop
 ## View transitions
 
 - **Navigation-level only.** Route changes, list to detail, a list that reorders or filters. A view transition can't be interrupted, a second one skips the first, and the snapshots block clicks. Anything hovered, dragged or toggled rapidly gets a transition or spring that retargets.
-- **Name what the change says.** A shared element says "same thing, going deeper"; a crossfade says "a new place". If it says nothing, skip it.
-- **Slides need a direction**: hierarchy or an ordered sequence. Tab to tab crossfades or has no transition.
+- **Pick the transition by what the user keeps.** The user follows one element into the next view: morph that element. Nothing carries over: crossfade. Neither applies: no transition.
+- **A slide needs an axis the user already knows**: a parent-to-child step, or a position in an ordered list. Siblings such as tabs have no axis, so they crossfade or switch at once.
 - **Morph what the user tracks**, such as a hero image or a title, not everything present on both sides.
 - Duration `--motion-dur-slow`, easing `--motion-ease-in-out`.
 - Direction comes from transition types and `:active-view-transition-type()`, not classes swapped from script.
