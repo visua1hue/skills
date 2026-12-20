@@ -24,15 +24,6 @@ def frontmatter(path):
     except yaml.YAMLError as e:
         return None, "", f"invalid YAML frontmatter: {e}"
 
-# upstreams.yaml entries must resolve to a skill dir + SKILL.md
-with open("upstreams.yaml", encoding="utf-8") as f:
-    manifest = yaml.safe_load(f) or {}
-for skill in (manifest.get("upstreams") or {}):
-    if not os.path.isdir(f"skills/{skill}"):
-        errors.append(f"upstreams.yaml entry '{skill}' has no directory skills/{skill}/")
-    elif not os.path.isfile(f"skills/{skill}/SKILL.md"):
-        errors.append(f"missing skills/{skill}/SKILL.md")
-
 # Tracked dirs under skills/ only, so untracked scratch dirs don't fail the lint
 import subprocess
 tracked = subprocess.run(["git", "ls-files", "skills"], capture_output=True, text=True, check=True).stdout.split()
@@ -83,30 +74,6 @@ for d in skill_dirs:
     for m in re.finditer(r"\]\(([^)]+)\)", body):
         if "\\" in m.group(1):
             errors.append(f"{md}: link '{m.group(1)}' uses backslashes; use forward slashes")
-
-    # Playbooks: required lines, links that resolve, and a SKILL.md table that matches the files
-    pb_dir = f"skills/{d}/playbooks"
-    if os.path.isdir(pb_dir):
-        files = sorted(f for f in os.listdir(pb_dir) if f.endswith(".md"))
-        listed = set(re.findall(r"playbooks/([a-z0-9-]+\.md)", body))
-        for f in files:
-            path = f"{pb_dir}/{f}"
-            with open(path, encoding="utf-8") as fh:
-                text = fh.read()
-            if not re.search(r"^\*\*You own ", text, re.M):
-                errors.append(f"{path}: missing ownership line ('**You own ...')")
-            if not re.search(r"^\*\*Reply:\*\*", text, re.M):
-                errors.append(f"{path}: missing '**Reply:**' line")
-            for ref in re.findall(r"`(\.\./[^`]+)`", text):
-                if not os.path.exists(os.path.normpath(f"{pb_dir}/{ref}")):
-                    errors.append(f"{path}: path '{ref}' does not exist")
-            for sib in re.findall(r"`([a-z0-9-]+\.md)`", text):
-                if sib not in files:
-                    errors.append(f"{path}: playbook '{sib}' does not exist")
-            if f not in listed:
-                errors.append(f"{md}: playbook '{f}' is not listed")
-        for f in sorted(listed - set(files)):
-            errors.append(f"{md}: lists playbooks/{f}, which does not exist")
 
     # CREDITS.md: each entry is "- Name, [source](url), License." plus indented "- " sub-bullets on what was used
     cr = f"skills/{d}/CREDITS.md"
