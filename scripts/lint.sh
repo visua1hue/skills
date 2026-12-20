@@ -83,8 +83,8 @@ for d in skill_dirs:
         for i, line in enumerate(lines):
             if line.startswith("- "):
                 entries += 1
-                if not re.match(r"^- [^,]+, \[[^\]]+\]\(https?://[^)]+\), [^,.]+\.$", line):
-                    errors.append(f"{cr}: entry '{line}' must read '- Name, [source](url), License.'")
+                if not re.match(r"^- [^,]+, \[[^\]]+\]\(https?://[^)]+\) \([^()]+\)$", line):
+                    errors.append(f"{cr}: entry '{line}' must read '- Name, [source](url) (License)'")
                 if i + 1 >= len(lines) or not lines[i + 1].startswith("  - "):
                     errors.append(f"{cr}: entry '{line}' needs a sub-bullet saying what was used")
         if not entries:
