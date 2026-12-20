@@ -1,5 +1,5 @@
 ---
-name: eng-principles
+name: neural-contract
 description: Engineering principles for designing, reviewing, and verifying code. Smallest diff, data shape first, separation of concerns, hot-path discipline, low reader load, named trade-offs and decision records, correctness under retries and concurrency, visible failures, modules that hide more than they expose, coupling matched to distance, root-cause fixes, and proof in the running app, command, or endpoint before work counts as done. Playbooks give step lists for investigation, architecture review, bug fix, feature, refactor, UI change, and skill change. Use when writing, reviewing, or refactoring code, fixing a bug, assessing a codebase's structure, or before claiming a change works.
 ---
 
