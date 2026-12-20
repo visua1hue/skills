@@ -1,6 +1,6 @@
 ---
 name: neural-antipattern
-description: Patterns that mark text as machine-written, with the fix for each. Covers brevity, filler, AI vocabulary, puffery, invented jargon, metaphor, sentence shape, punctuation, and formatting. Use when writing or editing docs, READMEs, commit messages, PRs, code comments, or skill text, and when asked to tighten, simplify, or de-slop writing. Applies to prose, not code.
+description: "Keeps agent output readable: short, concrete, free of filler and AI phrasing. Always on; applies to all output except code."
 ---
 
 # Neural antipattern
@@ -62,3 +62,7 @@ Patterns that mark text as machine-written, and the fix for each. Numbers are st
 33. **Title case headings.** Use sentence case.
 34. **Decorative emojis.** Remove from headings and bullets.
 35. **Curly quotes.** Use straight quotes.
+
+## Plans
+
+36. **Plans without open questions.** End a plan with its unresolved questions, each short and clear. Skip the list when there are none.
