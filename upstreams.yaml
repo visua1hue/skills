@@ -9,5 +9,5 @@ upstreams:
     repo: cloudflare/security-audit-skill
     path: skills/security-audit
     ref: main
-    last_synced: 2026-12-15
-    sha: 75b431404f911babb9e68df52ebb3cb074d45614
+    last_synced: 2026-12-21
+    sha: ff8913ca900023b4b50b7d0db54fb9c321d7d29f
