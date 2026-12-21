@@ -3,7 +3,7 @@ name: git-stack-flow
 description: Git commit and branch conventions, opening PRs, handling review feedback, branch deletion after merge, and worktree cleanup. Use when committing, branching, opening a PR, answering review comments, cleaning up after a PR merges, or pruning stale worktrees.
 ---
 
-# Git stack flow
+# Git Stack Flow
 
 Conventions for taking work from a commit to a merged PR, plus reclaiming disk from stale worktrees. Agent-agnostic: `git` is the only hard requirement. Use `gh` where noted if it's installed (`command -v gh`); if not, or if the project already relies on a different forge CLI or stacked-PR tool, use that instead. Fall back to the forge's web UI or asking the user to relay status when no CLI is available.
 

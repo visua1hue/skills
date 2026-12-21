@@ -3,7 +3,7 @@ name: motion-engine
 description: "Motion judgment and motion mechanics in one: the values, when to use them, and how to run them without dropped frames. Load when adding, reviewing or debugging animation."
 ---
 
-# Motion engine
+# Motion Engine
 
 Rules for deciding whether and how UI animates, and for shipping it without dropped frames or worse Core Web Vitals. Values: `references/motion-values.md`. WebGL: `references/frame-limits.md`.
 
