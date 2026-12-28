@@ -48,6 +48,14 @@ Generate a new `linear()` curve from a spring simulator (Motion's spring export,
 
 Entry start scale per component: popover, dropdown and menu `0.95`, tooltip `0.97`, modal `0.96`.
 
+## Natural motion
+
+Reuse the product's curve where it has one for that kind of element. Otherwise adjust the closest token by these rules:
+
+- **It lands at zero speed.** The second control point has y 1. Any lower and the element stops dead at the end.
+- **Something that appears starts fast** and covers half the distance in about the first 15% of the time. A large surface starts more gently than a small menu.
+- **Something already on screen starts gently.** The first control point has y 0, and it slows down at least as long as it speeds up.
+
 ## Durations
 
 - Button press feedback: 100 to 160ms, `--motion-dur-fast`.
