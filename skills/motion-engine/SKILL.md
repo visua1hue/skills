@@ -1,6 +1,6 @@
 ---
 name: motion-engine
-description: "Motion judgment and motion mechanics in one: the values, when to use them, and how to run them without dropped frames. Load when adding, reviewing or debugging animation."
+description: "Motion judgment and motion mechanics in one: the values, when to use them, and how to run them without dropped frames. Load when adding, prototyping, reviewing or debugging animation or motion."
 ---
 
 # Motion Engine
@@ -11,8 +11,9 @@ Rules for deciding whether and how UI animates, and for shipping it without drop
 
 - **No approximated values.** Curves, durations, scales and spring settings come from the values file. Never substitute a familiar-looking guess.
 - **Extend the project's motion tokens.** If the project has easing or duration tokens or a `DESIGN.md`, use them. A parallel set is a defect. JavaScript reads tokens with `getComputedStyle`, never hardcodes them.
+- **One motion language.** Elements that do the same job move the same way across the product. Look at its existing motion first, but don't copy motion that breaks a rule here.
 - **Details compound invisibly.** A user who never notices a single one is the goal. Motion that draws attention to itself has failed, except at the rare tier.
-- **Make the call.** One answer, the reason in one line, then the code. No menu of options.
+- **Make the call.** One recommendation, the reason in one line, then the prototype. No menu of options in text.
 
 ## When to animate
 
@@ -155,6 +156,16 @@ Rules for deciding whether and how UI animates, and for shipping it without drop
 - Duration `--motion-dur-slow`, easing `--motion-ease-in-out`.
 - Direction comes from transition types and `:active-view-transition-type()`, not classes swapped from script.
 - Traps and fixes for naming, cross-document, morph quality, focus and reduced motion: `references/view-transitions.md`.
+
+## Prototype
+
+Every new or retuned animation gets an interactive prototype, the working target the shipped version has to match. If the rules above rule the animation out, build none.
+
+- **Use the real component** and its real trigger, behind a development-only switch. Build a standalone HTML file only when there is no app to run it in. A video or a self-playing loop is not a prototype.
+- **Offer two or three ideas, recommend one.** They differ in where the motion starts, its path, or the order the parts arrive, not only in curve or speed. The recommended one fits the product's existing motion.
+- **Natural and fluid, every idea.** It responds at once, slows into place, and reverses smoothly mid-flight. Check it in slow motion.
+- **Let the user test it**: replay, slow motion, reduced motion, no animation, a few controls, and a button that copies the choice with its values.
+- **Don't wait for a pick.** Build the recommended idea into the component and hand over the prototype with it. After the pick, ship the same values as tokens and remove the rest.
 
 ## Review
 

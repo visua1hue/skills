@@ -13,4 +13,8 @@
   - Opt-in reduced motion
   - Copyright (c) 2026 Jakub Krehel.
 
+- Matt Pocock, [skills](https://github.com/mattpocock/skills) (MIT)
+  - Prototyping inside the real page, then removing the switch
+  - Copyright (c) 2026 Matt Pocock.
+
 The MIT permission notice is in the repository [LICENSE](../../LICENSE).
