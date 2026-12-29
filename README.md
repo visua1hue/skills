@@ -9,7 +9,7 @@ Context, loaded when it matters. [`AGENTS.md`](AGENTS.md) is the always-loaded e
 ### Skill Stack
 
 - [neural-antipattern](skills/neural-antipattern/): Plain, concise prose for docs, commits, and PRs
-- [neural-contract](skills/neural-contract/): Binding rules for every change, and the proof it works
+- [neural-principles](skills/neural-principles/): Binding rules for every change, and the proof it works
 - [git-stack-flow](skills/git-stack-flow/): Commit/branch conventions, PR flow, review feedback, and worktree cleanup
 - [motion-engine](skills/motion-engine/): Motion for interfaces: what to animate, on which engine, and how to optimize for frames
 
