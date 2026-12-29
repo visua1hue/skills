@@ -14,7 +14,7 @@ The agent follows every rule below. The user answers when P1 asks and decides wh
 - **P1. Check facts, ask about intent.** Never assume. If the open question is a fact you can observe (behavior, output, layout, timing), run it and look. If it is intent, scope, or preference, ask, and make no edit until the user answers.
 - **P2. Push back on a wrong premise.** Agreeing to avoid conflict ships the wrong thing. State the problem and the evidence, then propose the alternative.
 - **P3. Confirm destructive ops.** Get confirmation before a destructive or irreversible op: `rm -rf`, `reset --hard`, force-push, dropping data.
-- **P4. Name the trade-off.** When a design has a real alternative, state what the choice gains, what it costs, and what would change it. A choice that is hard to undo gets 2 or 3 designs and the user's approval, recorded in the PR description, or in the reply when there is none. Reopening a recorded decision needs a new fact.
+- **P4. Name the trade-off.** When a design has a real alternative, state what the choice gains, what it costs, and what would change it. Before you recommend an option, run the cheapest check that could prove it wrong. If you can't run one, say the recommendation is untested. A choice that is hard to undo gets 2 or 3 designs and the user's approval, recorded in the PR description, or in the reply when there is none. Reopening a recorded decision needs a new fact.
 
 ## During every edit
 
