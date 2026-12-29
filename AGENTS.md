@@ -1,2 +1,2 @@
-- Load `neural-contract` before you produce a change artifact: a diff, a file, a config, data, a branch. Applies to every change, and to saying it is done.
 - Load `neural-antipattern` at the start of every session and again after context compaction. Applies to all output artifacts, except code.
+- Load `neural-principles` before you produce a change artifact: a diff, a file, a config, data, a branch. Applies to every change, and to saying it is done.
