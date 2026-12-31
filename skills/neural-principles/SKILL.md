@@ -33,7 +33,7 @@ Check these again before saying done.
 - P12. Types match runtime. Untrusted input gets parsed into a typed value at the boundary, not cast. A type guard checks value types, not only that keys exist.
 - P13. An escape hatch (`any`, a cast, a non-null assertion, an ignore comment) needs a comment saying why it is safe.
 - P14. Let the compiler prove exhaustiveness over unions and enums.
-- P15. Keep the project's strict settings. Never turn a flag off to clear an error; fix the code.
+- P15. Never turn off or loosen a check (compiler flag, lint rule, CI step, assertion) to make it pass. Fix the code.
 - P16. Outbound data gets an explicit shape. Spreading an internal object leaks fields such as password hashes.
 - P17. Keep type-level code only when it catches an error a simpler type misses. A type other code depends on (an exported signature, a public generic) gets a type test with a case that must fail.
 
