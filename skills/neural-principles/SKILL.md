@@ -15,6 +15,10 @@ The agent follows every rule below. The user answers when P1 asks and decides wh
 - **P2. Push back on a wrong premise.** Agreeing to avoid conflict ships the wrong thing. State the problem and the evidence, then propose the alternative.
 - **P3. Confirm destructive ops.** Get confirmation before a destructive or irreversible op: `rm -rf`, `reset --hard`, force-push, dropping data.
 - **P4. Name the trade-off.** When a design has a real alternative, state what the choice gains, what it costs, and what would change it. Before you recommend an option, run the cheapest check that could prove it wrong. If you can't run one, say the recommendation is untested. A choice that is hard to undo gets 2 or 3 designs and the user's approval, recorded in the PR description, or in the reply when there is none. Reopening a recorded decision needs a new fact.
+- **P32. Function first, then security, then performance.** Before the first edit, write the user one line for each that applies, with what you will do about it, then continue.
+  - Security: input an attacker could control, who may call the code, what data it exposes.
+  - Performance: what grows with data, what runs on every request or in a loop.
+  - Ask only when the decision is the user's. Before saying done, show the check you ran for each.
 
 ## During every edit
 
@@ -58,7 +62,7 @@ Check these again before saying done.
 
 The steps in these two tasks have an order.
 
-- **P24. Fix root causes.**
+- **P24. Fix root causes.** Do the hard, right thing. Reject workarounds, even when the real fix is much more work.
   - Reproduce the bug where it was reported before the first edit, and keep the output. After the fix, rerun it and show both outputs.
   - Fix where the bad value first appears, not where the error shows. If the bug comes and goes, suspect overlap, retries, and out-of-order results.
   - "The error goes away" is not a cause.
@@ -70,6 +74,10 @@ The steps in these two tasks have an order.
   - Update every caller in the same change. Leave no compatibility layer unless callers can't change in the same release (published package, public API, stored data).
   - If the result is not easier to read or change, revert.
   - A bug found on the way gets noted and fixed separately.
+
+## Performance
+
+- **P31. Push hot paths to the hardware limit.** On hot paths and at scale, never accept the first working result. Compute the limit in bandwidth, cycles, cores, or frame time, iterate until near it, and keep only measured gains. Make slow code fast before you cache it. Leave cold bugfixes simple.
 
 ## Before saying done
 
