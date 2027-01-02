@@ -13,6 +13,12 @@ Context, loaded when it matters. [`AGENTS.md`](AGENTS.md) is the always-loaded e
 - [git-stack-flow](skills/git-stack-flow/): Commit/branch conventions, PR flow, review feedback, and worktree cleanup
 - [motion-engine](skills/motion-engine/): Motion for interfaces: what to animate, on which engine, and how to optimize for frames
 
+### Experimental
+
+May change or be removed.
+
+- [delusional](skills/delusional/): Rewrites your prompt the way an expert in that field would ask it
+
 ### Upstream
 
 Maintained by their authors.
