@@ -6,12 +6,18 @@ Context, loaded when it matters. [`AGENTS.md`](AGENTS.md) is the always-loaded e
 
 [MIT](LICENSE) licensed. Adapted work is credited, with its license, in the skill's own `CREDITS.md`.
 
-### Skill Stack
+### Agent Skills
 
 - [neural-antipattern](skills/neural-antipattern/): Plain, concise prose for docs, commits, and PRs
 - [neural-principles](skills/neural-principles/): Binding rules for every change, and the proof it works
 - [git-stack-flow](skills/git-stack-flow/): Commit/branch conventions, PR flow, review feedback, and worktree cleanup
 - [motion-engine](skills/motion-engine/): Motion for interfaces: what to animate, on which engine, and how to optimize for frames
+
+**Experimental**
+
+Still being tested. Expect changes.
+
+- [delusional](skills/delusional/): Rewrites your prompt the way an expert in that field would ask it
 
 ### Upstream
 
