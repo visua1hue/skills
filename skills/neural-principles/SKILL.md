@@ -50,6 +50,7 @@ Check these again before saying done.
   - pass a negative case for an unrelated reason, such as a different guard
   - promise more in the name than the input exercises
   - exist only to keep test-only exports or dead code alive
+  - break on an intended change to config, wording, styling, or internals that no caller or user relies on
 - P22. Before deleting a test, name the proof that remains. Being slow, or checking only fixed content, is no reason to delete a test. A test that fails on the baseline is a possible bug, not stale: don't delete or skip it. Reproduce it, report it, and fix the production code in its own change.
 - P23. To check a test, break the production code it protects. The test must fail on its assertion, not on a crash. Revert the break.
 
